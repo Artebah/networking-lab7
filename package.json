@@ -1,0 +1,12 @@
+{
+  "name": "lab7-session-integrity",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node --check crypto.js && node --check app.js && node --check server.js && node --check client.js",
+    "test": "node --test",
+    "start": "node server.js",
+    "client": "node client.js"
+  }
+}
